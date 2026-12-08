@@ -1,38 +1,21 @@
-<!-- Obsidian / Profile -->
 <p align="center">
   <img src="./assets/obsidian.svg" alt="Pedro Canellas — IT Operations, Infrastructure and Automation" width="100%" />
 </p>
 
-## 01 / Profile
+## About me
 
-I work in IT operations and technical support, with experience in computer hardware maintenance, IT asset management and process automation.
+I work in IT operations and technical support, mainly with computer maintenance, IT asset management and process automation.
 
-I'm building my skills in infrastructure, networking and system administration, with a focus on reliable systems and practical automation.
+I'm currently studying networking and system administration, and exploring ways to automate everyday IT tasks.
 
-## 02 / Experience & tools
+## Tools I work with
 
-| Area | Experience |
-| :--- | :--- |
-| IT Operations | Technical support, help desk, hardware maintenance and asset management |
-| Productivity | Windows, Microsoft Excel and Google Sheets |
-| Automation | Google Apps Script and AppSheet |
+`Windows` `Microsoft Excel` `Google Sheets` `Google Apps Script` `AppSheet`
 
-## 03 / Currently learning
+## Currently learning
 
-| Track | Topics |
-| :--- | :--- |
-| Networking | TCP/IP, DNS and DHCP |
-| Systems | Windows Server, Active Directory and Linux |
-| Automation | PowerShell |
-| Infrastructure | Virtualization and cloud computing |
-| Security | Information security fundamentals |
-
-## 04 / Portfolio direction
-
-I'm developing a technical portfolio centered on hands-on infrastructure labs, administrative scripts, process automation and technical documentation.
-
-Published work will be available in my [repositories](https://github.com/pedrobcanellas?tab=repositories).
-
----
-
-<sub>IT OPERATIONS / INFRASTRUCTURE / AUTOMATION</sub>
+- **Networking:** TCP/IP, DNS and DHCP
+- **Systems:** Windows Server, Active Directory and Linux
+- **Automation:** PowerShell
+- **Infrastructure:** virtualization and cloud computing
+- **Security:** information security fundamentals
