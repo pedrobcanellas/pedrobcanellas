@@ -1,46 +1,38 @@
+<!-- Obsidian / Profile -->
+<p align="center">
+  <img src="./assets/obsidian.svg" alt="Pedro Canellas — IT Operations, Infrastructure and Automation" width="100%" />
+</p>
 
-# Hello, I'm Pedro! 👋
+## 01 / Profile
 
-### IT Operations | Technical Support | Infrastructure & Networking
+I work in IT operations and technical support, with experience in computer hardware maintenance, IT asset management and process automation.
 
-Profissional de Tecnologia da Informação com experiência em
-suporte técnico, manutenção de computadores, gestão de
-ativos de TI e automação de processos.
+I'm building my skills in infrastructure, networking and system administration, with a focus on reliable systems and practical automation.
 
-## 💻 Professional Experience
+## 02 / Experience & tools
 
-- IT Operations
-- Technical Support & Help Desk
-- Computer Hardware Maintenance
-- IT Asset Management
-- Process Automation
+| Area | Experience |
+| :--- | :--- |
+| IT Operations | Technical support, help desk, hardware maintenance and asset management |
+| Productivity | Windows, Microsoft Excel and Google Sheets |
+| Automation | Google Apps Script and AppSheet |
 
-## 🛠️ Technologies & Tools
+## 03 / Currently learning
 
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge)
-![Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge)
-![AppSheet](https://img.shields.io/badge/AppSheet-2563EB?style=for-the-badge)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge)
+| Track | Topics |
+| :--- | :--- |
+| Networking | TCP/IP, DNS and DHCP |
+| Systems | Windows Server, Active Directory and Linux |
+| Automation | PowerShell |
+| Infrastructure | Virtualization and cloud computing |
+| Security | Information security fundamentals |
 
-## 📚 Learning Roadmap
+## 04 / Portfolio direction
 
-- Computer Networking
-- TCP/IP, DNS and DHCP
-- Windows Server
-- Active Directory
-- Linux
-- PowerShell
-- Virtualization
-- Cloud Computing
-- Information Security
+I'm developing a technical portfolio centered on hands-on infrastructure labs, administrative scripts, process automation and technical documentation.
 
-## 🎯 Career Goals
+Published work will be available in my [repositories](https://github.com/pedrobcanellas?tab=repositories).
 
-Build a solid career in IT Infrastructure, Networking,
-System Administration and Automation.
+---
 
-## 📂 Portfolio
-
-Technical projects and practical labs coming soon.
-
+<sub>IT OPERATIONS / INFRASTRUCTURE / AUTOMATION</sub>
